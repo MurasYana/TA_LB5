@@ -14,7 +14,7 @@ for word in words:
 print("4.Побудувати словник частот появи слів: ", dictWord)
 counts_list = []
 totalWords = len(words)
-uniqueWords = len(dictWord)
+uniqueWord = len(dictWord)
 for word, count in dictWord.items():
     counts_list.append((count, word))
 
@@ -24,7 +24,7 @@ counts_list.sort(reverse=True)
 # Беремо топ-5
 top_5 = counts_list[:5]
 print("5.1.Загальна кількість слів: ", totalWords)
-print("5.2.Кількість унукальних слів: ", uniqueWords)
+print("5.2.Кількість унукальних слів: ", uniqueWord)
 print("5.3.Топ-5 найчастіших слів:")
 for count, word in top_5:
     print(word, count, sep=":")
